@@ -16,7 +16,7 @@ roles:
   - name: buluma.mysql
     # Pin the shared probe until it is included in a Galaxy release.
     src: https://github.com/buluma/ansible-role-mysql.git
-    version: "28077812abd7196387d740a93e54d33f47471112"
+    version: "1bb836753b5a249b6fdf2341934230d5495b76fe"
   - name: buluma.openssl
   - name: buluma.php
   - name: buluma.python_pip
