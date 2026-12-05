@@ -21,6 +21,4 @@ roles:
   - name: buluma.selinux
   - name: buluma.zabbix_repository
   - name: buluma.zabbix_server
-    # Exercise the migrated dependency until its Galaxy release.
-    src: https://github.com/buluma/ansible-role-zabbix_server.git
-    version: "fd2306a118be4d997f0d90267b5b0920e527ccca"
+    version: "26.12.0"
