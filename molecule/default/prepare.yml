@@ -50,7 +50,7 @@
         - name: zabbix
       mysql_users:
         - name: zabbix
-          password: zabbix
+          password: "{{ zabbix_molecule_database_password }}"
           priv: "zabbix.*:ALL"
 
 # buluma.zabbix_server imports the zabbix schema via a handler flushed

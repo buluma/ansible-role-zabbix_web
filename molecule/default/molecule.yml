@@ -24,5 +24,11 @@ platforms:
     pre_build_image: true
 provisioner:
   name: ansible
+  inventory:
+    group_vars:
+      all:
+        zabbix_molecule_database_password: "{{ lookup('ansible.builtin.password', lookup('ansible.builtin.env', 'MOLECULE_EPHEMERAL_DIRECTORY') ~ '/zabbix-database-password') }}"
+        zabbix_server_database_password: "{{ zabbix_molecule_database_password }}"
+        zabbix_web_database_pass: "{{ zabbix_molecule_database_password }}"
 verifier:
   name: ansible
